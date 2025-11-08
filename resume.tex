@@ -1,1 +1,194 @@
-shawwar magi
+%-------------------------
+% Resume in Latex
+% Author : Shad Hassan
+% Website: https://github.com/Shad-hassan
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\usepackage{fancyhdr}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.375in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{\href{http://sourabhbajaj.com/}{\Large Shad Hassan}} & Email : \href{mailto:shadhassan8991@gmail.com}{shadhassan8991@gmail.com}\\
+  \href{https://github.com/Shad-hassan}{https://github.com/Shad-hassan} & Mobile : 01952087074 \\
+\end{tabular*}
+
+%-----------Overview-----------------
+\section{Professional Summary}
+Full Stack & DevOps Engineer with 2+ years of hands-on experience building scalable MERN and Next.js applications, crafting clean, maintainable code, modern UI/UX, and secure, collaborative development workflows.
+
+
+
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+  \resumeSubheading
+    {Krishibid Group}{Kazipara, Mirpur, Dhaka-1216}
+    {DevOps Engineer (Full Stack)}{July 2025 -- Present}
+    \resumeItemListStart
+    \resumeItem{Team Development Ecosystem on Dedicated Server}
+      {Architected and orchestrated a \textbf{containerized development ecosystem} on a dedicated Ubuntu server, integrating Dockerized services, PostgreSQL containers, Gitea for Git hosting, Hopscotch for API testing, and pgAdmin for database management, providing a collaborative, multi-user development platform for the entire team.}
+    \resumeItem{Secure Remote Access \& Networking}
+      {Configured secure \textbf{OpenSSH access} and container network port mappings, enabling safe, efficient multi-user access to all services and databases.}
+    \resumeItem{Production-Ready API Development}
+      {Developed a \textbf{GraphQL API} using Express, PostgreSQL, and Socket.io for the upcoming e-commerce platform, supporting both web and Flutter mobile apps with a single backend architecture.}
+    \resumeItem{Mentorship \& Internal Application Development}
+  {Supervised and onboarded new developers, guiding the design and development of a WhatsApp-like internal chat and task management application, ensuring \textbf{secure team communication} and efficient \textbf{task management} across the organization.}
+    \resumeItem{Infrastructure Troubleshooting \& Optimization}
+      {Resolved critical integration challenges, including container networking conflicts, database connectivity issues, and SSH port mapping problems, ensuring uninterrupted multi-user collaboration and maintainable infrastructure.}
+  \resumeItemListEnd
+
+    \resumeSubheading
+      {}{} % leave blank or merge into previous company entry
+      {Junior Software Engineer (Full Stack)}{June 2024 -- June 2025}
+      \resumeItemListStart
+        \resumeItem{Website Performance \& SEO Optimization}
+          {Achieved \textbf{10,000+ monthly organic visits} through targeted SEO strategies, keyword optimization, and metadata implementation in the React-based web app.}
+        \resumeItem{User Engagement Growth}
+          {Drove \textbf{1,000+ monthly WhatsApp interactions} by designing intuitive CTAs and optimizing user journeys.}
+        \resumeItem{Corporate Website Revamp}
+          {Revamped the corporate website using React, delivering a minimalistic, high-performance interface aligned with the “Green Bangladesh” brand vision.}
+        \resumeItem{Backend Architecture \& CMS}
+          {Deployed a serverless Node.js backend with MVC microservices supporting CMS, newsletter automation, image uploads, and contact form workflows.}
+        \resumeItem{Secure Admin Dashboard}
+          {Engineered a role-based (RBAC) admin dashboard for content management across subsidiaries.}
+      \resumeItemListEnd
+
+%-----------PROJECTS-----------------
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    \resumeSubItem{Krishibid Group Website}{\url{https://krishibidgroup.com/}}
+      \begin{itemize}
+        \item Full-stack React corporate website with multilingual support and a heavily encrypted dashboard custom built content management system (\texttt{.com} for English, \texttt{.com.bd} for Bangla).
+      \end{itemize}
+
+    \resumeSubItem{Karikr}{\url{https://sunny-marigold-ba8b37.netlify.app/}}
+      \begin{itemize}
+        \item Full-stack MERN-inspired inventory and booking app with polished, interactive UI/UX and smooth animations.
+        \item Firebase-powered authentication and CRUD demonstrating end-to-end application design.
+      \end{itemize}
+
+    \resumeSubItem{Thwip!}{\url{https://jovial-dieffenbachia-572021.netlify.app/}}
+      \begin{itemize}
+        \item Full-stack blog platform with immersive frontend and curated content management.
+        \item Personalized wish lists and Firebase-backed data handling delivering a seamless interactive experience.
+      \end{itemize}
+
+  \resumeSubHeadingListEnd
+
+%
+
+%--------PROGRAMMING SKILLS------------
+\section{Programming Skills}
+ \resumeSubHeadingListStart
+   \item{
+     \textbf{Languages}{: JavaScript (ES6+), TypeScript, Python, SQL, XML, HTML5, CSS}
+   }
+   \item{
+     \textbf{Frontend}{: ReactJS, Next.js, Tailwind CSS, Three.js, Three Fiber, Framer Motion}
+   }
+   \item{
+     \textbf{Backend}{: Node.js, Express, GraphQL (with OpenGraph integration), REST APIs, Socket.io, MVC architecture}
+   }
+   \item{
+     \textbf{ORMs / Query Builders}{: Prisma, Drizzle}
+   }
+   \item{
+     \textbf{Databases}{: PostgreSQL, MySQL, MongoDB}
+   }
+   \item{
+     \textbf{DevOps / Tools}{: Docker, Linux, Shell Scripting, Vercel, Git/GitHub, Gitea, OpenSSH, Hopscotch, CI/CD automation, Serverless architecture}
+   }
+   \item{
+     \textbf{Security \& Auth}{: Firebase, JWT, OAuth 2.0, SSH keys, pgcrypto, pg-token, RBAC, Better-Auth}
+   }
+   \item{
+     \textbf{Other / Productivity}{: SEO Optimization, Multilingual Deployment, Content Management System, Obsidian}
+   }
+ \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Independent University, Bangladesh (IUB)}{Dhaka, Bangladesh}
+      {Bachelor of Science in Electrical and Electronic Engineering; GPA: 3.2/4}{Aug. 2017 -- Nov. 2022}
+    \resumeSubheading
+      {General Educational Development (GED)}{Dhaka, Bangladesh}
+      {Score: 672/800 (CGPA 3.36/4) — 89th percentile rank in Mathematical Reasoning}{Completed: 2017}
+    \resumeSubheading
+      {Manarat Dhaka International School and College}{Dhaka, Bangladesh}
+      {GCE O’Levels; CGPA: 3.5/4 — A’s in all Science subjects}{Completed: 2014}
+  \resumeSubHeadingListEnd
+
+
+
+%-------------------------------------------
+\end{document}
